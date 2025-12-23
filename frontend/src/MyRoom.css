@@ -1,0 +1,38 @@
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.room-container {
+  min-height: 100vh;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #e0ecff, #ffffff);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.room-container h2 {
+  color: #1e3a8a;
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+.room-card {
+  background: white;
+  width: 100%;
+  max-width: 420px;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.room-card p {
+  font-size: 1.05rem;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.room-card p strong {
+  color: #1e40af;
+}
